@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Audio Recorder"
+        android:textSize="28sp"
+        android:textColor="#7B4F42"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/btn_record"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="Record Audio"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#CDAE9E"
+        android:textSize="18sp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:padding="10dp"
+        android:stateListAnimator="@null"
+        android:clipToOutline="true"/>
+
+    <Button
+        android:id="@+id/btn_stop"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="Stop Recording"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#BFA6A0"
+        android:textSize="18sp"
+        android:layout_marginBottom="10dp"
+        android:padding="10dp"
+        android:enabled="false"
+        android:stateListAnimator="@null"
+        android:clipToOutline="true"/>
+
+    <Button
+        android:id="@+id/btn_upload"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="Upload to Firebase"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#A88F80"
+        android:textSize="18sp"
+        android:enabled="false"
+        android:padding="10dp"
+        android:stateListAnimator="@null"
+        android:clipToOutline="true"/>
+</LinearLayout>
